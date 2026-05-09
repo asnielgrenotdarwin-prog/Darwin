@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería Ajofrín - Tradición de Toledo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🧁 Pastelería Ajofrín</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Principal -->
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h2>Bienvenido a Pastelería Ajofrín</h2>
+                <p>Tradición pastelera de Toledo desde 1985</p>
+                <button class="btn-primary">Conocer nuestros productos</button>
+            </div>
+        </section>
+
+        <!-- Sección de Productos -->
+        <section id="productos" class="productos">
+            <div class="container">
+                <h2>Nuestros Productos</h2>
+                <div class="productos-grid">
+                    <div class="producto-card">
+                        <div class="producto-imagen">🥐</div>
+                        <h3>Croissants</h3>
+                        <p>Croissants frescos de hojaldre crujiente</p>
+                        <span class="precio">€3.50</span>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-imagen">🎂</div>
+                        <h3>Tartas Personalizadas</h3>
+                        <p>Tartas a medida para tus celebraciones</p>
+                        <span class="precio">Desde €25</span>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-imagen">🍰</div>
+                        <h3>Pasteles Clásicos</h3>
+                        <p>Recetas tradicionales de Toledo</p>
+                        <span class="precio">€4.00</span>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-imagen">🍪</div>
+                        <h3>Galletas Artesanales</h3>
+                        <p>Galletas hechas con ingredientes naturales</p>
+                        <span class="precio">€2.50</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="contacto">
+            <div class="container">
+                <h2>Contacto</h2>
+                <form class="formulario-contacto">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar</button>
+                </form>
+                <div class="info-contacto">
+                    <p><strong>Dirección:</strong> Calle Principal 123, Toledo, España</p>
+                    <p><strong>Teléfono:</strong> +34 925 123 456</p>
+                    <p><strong>Email:</strong> info@pasteleriaajofrin.es</p>
+                    <p><strong>Horario:</strong> Lunes a Viernes: 8:00 - 20:00 | Sábados: 9:00 - 19:00</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 Pastelería Ajofrín. Tradición de Toledo.</p>
+            <div class="legal-links">
+                <a href="#" onclick="showLegal('aviso')">Aviso Legal</a> | 
+                <a href="#" onclick="showLegal('privacidad')">Privacidad</a> | 
+                <a href="#" onclick="showLegal('cookies')">Cookies</a>
+            </div>
+            <div class="socials">
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para mostrar los textos legales sin salir de la página -->
+    <div id="legal-modal" class="lightbox" onclick="this.style.display='none'">
+        <div class="legal-box" onclick="event.stopPropagation()">
+            <span class="close-lightbox" onclick="document.getElementById('legal-modal').style.display='none'">&times;</span>
+            <div id="legal-text-content"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
